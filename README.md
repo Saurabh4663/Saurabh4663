@@ -26,11 +26,15 @@ The rule-based chat planner passed **36 of 40** sample tasks. Four requests had 
 
 <img src="assets/tools.svg" width="100%" alt="Python, FastAPI, LangChain, FAISS, MongoDB, SQLite, C++ and GitHub Actions">
 
-## Practice and activity
+## GitHub stats and streaks
+
+<a href="https://github.com/Saurabh4663#year-list-container"><img src="assets/activity.svg" width="100%" alt="Public repositories, contributions, active days, current and best streaks, and daily contributions over the last 30 days"></a>
+
+<sub>[Updated daily with GitHub Actions](https://github.com/Saurabh4663/Saurabh4663/actions/workflows/activity.yml) · Streaks count consecutive days with contributions in the past year. Today stays open until the day ends.</sub>
+
+## Coding practice
 
 [Daily Code Lab](https://github.com/Saurabh4663/daily-code-lab) is my 30-day practice plan for algorithms, SQL and machine learning. Each starter exercise focuses on a specific edge case, such as how to report precision when a classifier makes no positive predictions.
 
 [Practice plan](https://github.com/Saurabh4663/daily-code-lab/blob/main/PLAN.md) · [Automated checks](https://github.com/Saurabh4663/daily-code-lab/actions) · [Contribution history](https://github.com/Saurabh4663#year-list-container)
-
-**GitHub snapshot · 21 Dec 2026** &nbsp; 14 public repositories, including 6 primarily in Python and 4 in Jupyter Notebook.
 
