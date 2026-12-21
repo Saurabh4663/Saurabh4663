@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Saurabh Tiwari • Applied AI and backend development • Open to opportunities">
+<img src="assets/banner.svg" width="100%" alt="Saurabh Tiwari • Open to opportunities">
 
 I build Python APIs and AI applications. My recent projects explore two questions. How can readers verify answers from their PDFs? How should a food ordering assistant handle a cart that changes after checkout starts?
 

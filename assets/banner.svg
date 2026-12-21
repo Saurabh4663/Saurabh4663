@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 304" width="1120" height="304" role="img" aria-labelledby="title desc">
   <title id="title">Saurabh Tiwari</title>
-  <desc id="desc">Applied AI and backend development. Open to opportunities.</desc>
+  <desc id="desc">Open to opportunities.</desc>
   <defs>
     <linearGradient id="sky"><stop stop-color="#0b162a"/><stop offset="1" stop-color="#142741"/></linearGradient>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2cfeb" opacity=".24"/></pattern>
@@ -48,12 +48,11 @@
     </g>
     <g fill="#86f5da">
       <circle cx="709" cy="93" r="4"/><circle cx="1049" cy="226" r="3"/>
-      <circle cx="67" cy="67" r="6"/>
+      <circle cx="67" cy="103" r="6"/>
     </g>
-    <text x="87" y="73" font-family="monospace" font-size="18" letter-spacing="2.2" fill="#86f5da">OPEN TO OPPORTUNITIES</text>
+    <text x="87" y="109" font-family="monospace" font-size="18" letter-spacing="2.2" fill="#86f5da">OPEN TO OPPORTUNITIES</text>
     <g font-family="Inter, Segoe UI, Arial, sans-serif">
-      <text x="58" y="164" font-size="76" letter-spacing="-2.8" font-weight="700" fill="#f7fbff">Saurabh Tiwari</text>
-      <text x="62" y="225" font-size="32" fill="#c1d5ed">Applied AI  ·  Backend development</text>
+      <text x="58" y="200" font-size="76" letter-spacing="-2.8" font-weight="700" fill="#f7fbff">Saurabh Tiwari</text>
     </g>
   </g>
 </svg>
