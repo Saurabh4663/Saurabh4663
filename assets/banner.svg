@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 304" width="1120" height="304" role="img" aria-labelledby="title desc">
+  <title id="title">Saurabh Tiwari</title>
+  <desc id="desc">Applied AI and backend development. Open to opportunities.</desc>
+  <defs>
+    <linearGradient id="sky"><stop stop-color="#0b162a"/><stop offset="1" stop-color="#142741"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2cfeb" opacity=".24"/></pattern>
+    <clipPath id="card"><rect width="1120" height="304" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1120" height="304" fill="url(#sky)"/>
+    <rect x="637" width="483" height="304" fill="url(#dots)"/>
+    <g transform="translate(890 150)" stroke-width="1.55" fill="none">
+    <ellipse rx="146" ry="65" transform="rotate(-65) translate(0.00 0)" stroke="#5ce3ce" opacity="0.36"/>
+    <ellipse rx="146" ry="65" transform="rotate(-61.45) translate(3.55 0)" stroke="#5ce3ce" opacity="0.37"/>
+    <ellipse rx="146" ry="65" transform="rotate(-57.9) translate(7.05 0)" stroke="#5ce3ce" opacity="0.38"/>
+    <ellipse rx="146" ry="65" transform="rotate(-54.35) translate(10.47 0)" stroke="#5ce3ce" opacity="0.40"/>
+    <ellipse rx="146" ry="65" transform="rotate(-50.8) translate(13.76 0)" stroke="#5ce3ce" opacity="0.41"/>
+    <ellipse rx="146" ry="65" transform="rotate(-47.25) translate(16.88 0)" stroke="#5ce3ce" opacity="0.42"/>
+    <ellipse rx="146" ry="65" transform="rotate(-43.7) translate(19.79 0)" stroke="#5ce3ce" opacity="0.43"/>
+    <ellipse rx="146" ry="65" transform="rotate(-40.150000000000006) translate(22.45 0)" stroke="#5ce3ce" opacity="0.44"/>
+    <ellipse rx="146" ry="65" transform="rotate(-36.6) translate(24.84 0)" stroke="#5ce3ce" opacity="0.46"/>
+    <ellipse rx="146" ry="65" transform="rotate(-33.05) translate(26.93 0)" stroke="#5ce3ce" opacity="0.47"/>
+    <ellipse rx="146" ry="65" transform="rotate(-29.5) translate(28.68 0)" stroke="#5ce3ce" opacity="0.48"/>
+    <ellipse rx="146" ry="65" transform="rotate(-25.950000000000003) translate(30.08 0)" stroke="#5ce3ce" opacity="0.49"/>
+    <ellipse rx="146" ry="65" transform="rotate(-22.400000000000006) translate(31.10 0)" stroke="#5ce3ce" opacity="0.50"/>
+    <ellipse rx="146" ry="65" transform="rotate(-18.85) translate(31.74 0)" stroke="#5ce3ce" opacity="0.52"/>
+    <ellipse rx="146" ry="65" transform="rotate(-15.300000000000004) translate(32.00 0)" stroke="#5ce3ce" opacity="0.53"/>
+    <ellipse rx="146" ry="65" transform="rotate(-11.75) translate(31.85 0)" stroke="#5ce3ce" opacity="0.54"/>
+    <ellipse rx="146" ry="65" transform="rotate(-8.200000000000003) translate(31.32 0)" stroke="#83b2ff" opacity="0.55"/>
+    <ellipse rx="146" ry="65" transform="rotate(-4.650000000000006) translate(30.39 0)" stroke="#83b2ff" opacity="0.56"/>
+    <ellipse rx="146" ry="65" transform="rotate(-1.1000000000000014) translate(29.10 0)" stroke="#83b2ff" opacity="0.58"/>
+    <ellipse rx="146" ry="65" transform="rotate(2.450000000000003) translate(27.44 0)" stroke="#83b2ff" opacity="0.59"/>
+    <ellipse rx="146" ry="65" transform="rotate(6) translate(25.45 0)" stroke="#83b2ff" opacity="0.60"/>
+    <ellipse rx="146" ry="65" transform="rotate(9.549999999999997) translate(23.14 0)" stroke="#83b2ff" opacity="0.61"/>
+    <ellipse rx="146" ry="65" transform="rotate(13.099999999999994) translate(20.55 0)" stroke="#83b2ff" opacity="0.62"/>
+    <ellipse rx="146" ry="65" transform="rotate(16.64999999999999) translate(17.70 0)" stroke="#83b2ff" opacity="0.64"/>
+    <ellipse rx="146" ry="65" transform="rotate(20.19999999999999) translate(14.63 0)" stroke="#83b2ff" opacity="0.65"/>
+    <ellipse rx="146" ry="65" transform="rotate(23.75) translate(11.39 0)" stroke="#b7a5ff" opacity="0.66"/>
+    <ellipse rx="146" ry="65" transform="rotate(27.299999999999997) translate(8.00 0)" stroke="#b7a5ff" opacity="0.67"/>
+    <ellipse rx="146" ry="65" transform="rotate(30.849999999999994) translate(4.52 0)" stroke="#b7a5ff" opacity="0.68"/>
+    <ellipse rx="146" ry="65" transform="rotate(34.39999999999999) translate(0.98 0)" stroke="#b7a5ff" opacity="0.70"/>
+    <ellipse rx="146" ry="65" transform="rotate(37.94999999999999) translate(-2.58 0)" stroke="#b7a5ff" opacity="0.71"/>
+    <ellipse rx="146" ry="65" transform="rotate(41.5) translate(-6.10 0)" stroke="#b7a5ff" opacity="0.72"/>
+    <ellipse rx="146" ry="65" transform="rotate(45.05) translate(-9.54 0)" stroke="#b7a5ff" opacity="0.73"/>
+    <ellipse rx="146" ry="65" transform="rotate(48.599999999999994) translate(-12.87 0)" stroke="#b7a5ff" opacity="0.74"/>
+    <ellipse rx="146" ry="65" transform="rotate(52.14999999999999) translate(-16.04 0)" stroke="#b7a5ff" opacity="0.76"/>
+    <ellipse rx="146" ry="65" transform="rotate(55.69999999999999) translate(-19.01 0)" stroke="#b7a5ff" opacity="0.77"/>
+    </g>
+    <g fill="#86f5da">
+      <circle cx="709" cy="93" r="4"/><circle cx="1049" cy="226" r="3"/>
+      <circle cx="67" cy="67" r="6"/>
+    </g>
+    <text x="87" y="73" font-family="monospace" font-size="18" letter-spacing="2.2" fill="#86f5da">OPEN TO OPPORTUNITIES</text>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <text x="58" y="164" font-size="76" letter-spacing="-2.8" font-weight="700" fill="#f7fbff">Saurabh Tiwari</text>
+      <text x="62" y="225" font-size="32" fill="#c1d5ed">Applied AI  ·  Backend development</text>
+    </g>
+  </g>
+</svg>

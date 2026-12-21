@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="38" viewBox="0 0 920 38" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+<title>Python, FastAPI, LangChain, FAISS, MongoDB, SQLite, C++, GitHub Actions</title>
+<rect x="0" width="94" height="38" rx="9" fill="#15263b"/><text x="47" y="25" fill="#92e5d8">Python</text>
+<rect x="102" width="108" height="38" rx="9" fill="#15263b"/><text x="156" y="25" fill="#b6cdfb">FastAPI</text>
+<rect x="218" width="131" height="38" rx="9" fill="#15263b"/><text x="283" y="25" fill="#92e5d8">LangChain</text>
+<rect x="357" width="83" height="38" rx="9" fill="#15263b"/><text x="398" y="25" fill="#b6cdfb">FAISS</text>
+<rect x="448" width="115" height="38" rx="9" fill="#15263b"/><text x="505" y="25" fill="#92e5d8">MongoDB</text>
+<rect x="571" width="91" height="38" rx="9" fill="#15263b"/><text x="616" y="25" fill="#b6cdfb">SQLite</text>
+<rect x="670" width="65" height="38" rx="9" fill="#15263b"/><text x="702" y="25" fill="#92e5d8">C++</text>
+<rect x="743" width="177" height="38" rx="9" fill="#15263b"/><text x="831" y="25" fill="#b6cdfb">GitHub Actions</text>
+</svg>
